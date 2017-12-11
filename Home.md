@@ -1,0 +1,1 @@
+This is a basic lottery program written in python 2.7
